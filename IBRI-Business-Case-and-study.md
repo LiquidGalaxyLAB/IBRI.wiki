@@ -1,5 +1,3 @@
-# IBRI Business Case and study
-
 1. INTRODUCTION (brief explanation about the project and the focusing of this study)
 2. NEEDS ( develop all the points that show why this project is needed)
 3. STRATEGIC ANALYSIS
@@ -52,29 +50,32 @@ Current law does not permit the use of drones without pilot control, but in our 
 During the last years, a big economic crisis has hit the European economy. This economic instability has had a “good” impact on society, in terms of health, because they have got interested in outdoors activities, such as running, trekking, cycling…
 Mountain is the perfect landscape to enjoy nature, and that is the reason why lots of people chose it for going on excursions. As people interest is increasing, the possibilities of having an accident are growing too, because some of them do not have the knowledge that is required. This is reflected in the following graphic, which shows the evolution of the number of rescues in Catalonia from 2010 to 2015.
 
+![](http://i.imgsafe.org/39da2a28d8.png)
+
 Statistics also say that this 2016 the number of missing people is increasing in Catalonia, as since January to April the number of missing people has doubled the number of the previous year in the same period. 
 So, the number of rescues is proportional to the amount of people. Here is where problems start. Rescue somebody is not cheap. Lots of services are deployed in order to find the missing people as fast as possible. These services include: police, medical deployment, helicopters…
 Imagine how much money is set aside for this kind of situations. The most expensive service is the helicopter, which costs approximately 4000€/hour and a rescue tend to last 3 hours. Obviously, deploying more than one helicopter would be unthinkable unless in a special case. Compare this sum of money to the insignificant cost that the electricity needed to charge drone batteries.
 As a rescue can cost so much, the government makes those people who got lost because of their carelessness pay for the rescue services.
 Now, imagine the next situation: a hiker has gone with the obligatory equipment and he falls down a cliff by accident. He/she has a broken leg and his/her mobile phone has broken in the fall. After several hours disappeared his/her family calls the authorities and they begin to establish a rescue plan. They have three options:
-1-      Send all the usual services, including one helicopter, to the area where the person is thought to be.
-2-      Use IBRI in order to find the missing person quickly with the deployment of the minimum emergency services and the deployment of drones.
-3- 	     Use both of them combined to make the rescue as easy as possible.
+  1. Send all the usual services, including one helicopter, to the area where the person is thought to be.
+  2. Use IBRI in order to find the missing person quickly with the deployment of the minimum emergency services and the deployment of drones.
+  3. Use both of them combined to make the rescue as easy as possible.
 For the government, the first option entail the most expensive rescue, and the most dangerous one as there are more people in the field. The second one could be the best option, not only because the money saving but the promptness of the job.
 Rescue tasks are considered high-risk jobs, so all the people related to them are well payed. As the drone would do part of those jobs, some salaries would be saved.
 We should mention that drones are not cheap, so governments would have to make an investment in these devices, but this investment would never be as high as the one needed to purchase helicopters.
 To sum up, IBRI offers an alternative method to the current rescues without the amount of costs that they involve.
+
 3. Technological factors
 The fundamental element of the project is technology. In general terms, it consists in a smartphone that can detect a wireless signal sent out by a beacon called Physical Web.
 First of all, we should mention that this project is thought for those situations where it is impossible for the missing people to communicate to someone. In this case, their relatives or friends would be the ones who would notify the disappearance of them.
 The missing people are supposed to carry a personal Physical Web, a device that uses a new Bluetooth Low Energy (BLE) system that is continuously sending s wireless signal that contains information that eases the SAR tasks. This information can be divided in three parameters:
--          UUID: A Universal Unique IDentificator, to recognise the missing person with the beacon.
--          URL: It contains the user personal information.
--    	 Transmission Power: Used to determine the distance between the smartphone and the beacon.
+  * UUID: A Universal Unique IDentificator, to recognise the missing person with the beacon.
+  * URL: It contains the user personal information.
+  * Transmission Power: Used to determine the distance between the smartphone and the beacon.
 This signal is detected with a smartphone, the one who sends the information received from the beacon to the operators. This smartphone is in a drone, and the drone is the one who goes over the mountain, following the route that the operator has previously broadcast to it.
 The drone used in SAR tasks must be autonomous, that means that no pilot is required. 
  
-5. ANALYSIS OF THE COMPETITION
+## 5. ANALYSIS OF THE COMPETITION
 The use of unmanned aerial systems for civilian SAR operations or disaster management is not new. Projects similar to IBRI have been done before, but there are no news about any of them to have come out.
 There are many projects similar to IBRI, but there are no real deployments, even though their crowdfunding efforts. This similarity is the fact that drones are controlled by somebody, instead of being autonomous. This kind of drones have the safety that the pilots know exactly where the drone is and what it has in its surroundings, whereas IBRI drone would conduct the mission by itself.
 An example of a company that uses drones to speed up SAR tasks is “S.W.A.R.M”. This company is made up of volunteers, who are people that have a drone and want to help other people to find their missing folks with their drone knowledge. As all the involved are volunteers, this company neither pay them nor earns money for their services. The volunteers have to incur with all the costs of the mission, so people who is affected do not have to worry about anything else.
@@ -86,28 +87,28 @@ The competition in this area is serious, because there are lots of similar proje
 
 
 
-6. SWOT ANALYSIS
-STRENGTHS
--          Reduces the duration of the rescue
--          Less emergency services are needed when the deployment of the drone
--          No need of drone pilots
--          Money saving, as drones are cheaper than a helicopter
--          Qualified and motivated personnel working in the project
--          Google collaboration in the project
-WEAKNESSES
--          Technology: drone’s failure system
--          Impossibility of deployment because of bad weather
--          People’s insecurity about a drone looking for people
-OPPORTUNITIES
--          Number of missing people is increasing
--          It would be the first project of this kind to set in motion
--          People’s wish of a more efficient service
-THREATS
--          Other projects similar to IBRI
--          Law difficulties
--          People’s attitude towards respecting the drone’s job
+## 6. SWOT ANALYSIS
+### STRENGTHS
+  * Reduces the duration of the rescue
+  * Less emergency services are needed when the deployment of the drone
+  * No need of drone pilots
+  * Money saving, as drones are cheaper than a helicopter
+  * Qualified and motivated personnel working in the project
+  * Google collaboration in the project
+### WEAKNESSES
+  * Technology: drone’s failure system
+  * Impossibility of deployment because of bad weather
+  * People’s insecurity about a drone looking for people
+### OPPORTUNITIES
+  * Number of missing people is increasing
+  * It would be the first project of this kind to set in motion
+  * People’s wish of a more efficient service
+### THREATS
+  * Other projects similar to IBRI
+  * Law difficulties
+  * People’s attitude towards respecting the drone’s job
 
-8. CONTINGENCY PLAN
+## 8. CONTINGENCY PLAN
 When working with drones we cannot ensure that the drone will return to the base, so for these cases an emergency plan has to be done. The reasons why these might happen are very different: weather conditions, human’s action, failure system...
 In all the cases, the rescue drone would not come back, so we would have two “things” to look for, the missing people and the drone. Missing people would be easier to find because of the physical web, but what about the drone? It would be like looking for a needle in a haystack. For this reason, rescue drones would have a physical web integrated. By this way, if ever a drone gets lost, the app could declare it missing and another drone would look for the missing people and the drone.
 To speed up SAR tasks, more than one drone would be deployed, in order to make up the lost time.
