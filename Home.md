@@ -1,3 +1,3 @@
-![](http://i.imgsafe.org/4b57585fd8.png)
+![](http://i.imgsafe.org/4b5f03144f.png)
 
 This project is proposing of a civil security solution using physical web as main technology and drones (UAV) to find missing people. The way to find them is by using multiple unattended aerial vehicles (as known as drone). The main idea from this project is to find a missing person scanning an area with one or more drones who will be receiving the physical web beacon Bluetooth signal to determinate the gps position from it in case of emergency.
