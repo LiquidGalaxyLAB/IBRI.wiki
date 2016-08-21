@@ -1,0 +1,63 @@
+Prerequisites
+-------------
+
+- [DJango](https://www.djangoproject.com)
+
+
+###1. Install packages:
+```
+apt-get install git virtualenvwrapper python-virtualenv python-dev gcc -y
+```
+
+###2. Get the latest git version and go inside:
+```
+git clone https://github.com/LiquidGalaxyLAB/IBRI.git
+```
+
+###3. Create environment and install dependencies:
+```
+chmod 777 IBRI # only if you have database writting problems
+cd IBRI
+virtualenv env
+source env/bin/activate
+pip install -r requeriments.txt
+```
+
+###4. Export local settings variables
+
+Get maps api key from [Google developers](https://developers.google.com/)
+Get weather api key from [Openweathermap](http://openweathermap.org/)
+
+```
+python installer.py # and follow the instructions
+```
+
+or
+
+```
+echo 'WMAPAPI = "<API_KEY>"' >> local_settings.py
+echo 'GAPI = "<API_KEY>"' >> local_settings.py
+echo 'IBRI_URL = "https://www.your.url/ibri_path/"' >> local_settings.py
+echo 'KML_DIR = "/path/to/save/kml/files/"' >> local_settings.py
+chmod 777 db.sqlite3
+```
+
+By default the project contains a pair of keys to sign inside fieldkeys dir. If you want to create your own pair run this (warning, if you change the keys the default db.sqlite3 won't work):
+
+```
+keyczart create --location=fieldkeys/ --purpose=crypt
+keyczart addkey --location=fieldkeys/ --status=primary
+```
+
+###5. Run server
+```
+ibri-start <ip> <port>
+```
+
+Or
+
+```
+source env/bin/activate # if not activated
+python manage.py migrate # optional
+python manage.py runserver <ibri_ip> <ibri_port> # optional arguments
+```
